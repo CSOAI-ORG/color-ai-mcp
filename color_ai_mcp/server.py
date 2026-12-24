@@ -2,7 +2,7 @@
 Color AI MCP Server — Color manipulation and accessibility tools."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import colorsys
 import math
